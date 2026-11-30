@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<maquinas>
+  <maquina id="pizza-italia" rareza="3"><nombre>Pizza recién horneada</nombre><pais>Italia</pais><ciudad>Roma</ciudad><precio>5 € aprox.</precio></maquina>
+  <maquina id="cartas-pokemon-japon" rareza="3"><nombre>Sobres de cartas Pokémon</nombre><pais>Japón</pais><ciudad>Tokio</ciudad><precio>500 ¥ aprox.</precio></maquina>
+  <maquina id="oro-emiratos" rareza="4"><nombre>Cajero de lingotes de oro</nombre><pais>Emiratos Árabes Unidos</pais><ciudad>Dubái</ciudad><precio>Según el precio del oro</precio></maquina>
+  <maquina id="cangrejos-china" rareza="3"><nombre>Cangrejos vivos</nombre><pais>China</pais><ciudad>Shanghái</ciudad><precio>2-4 € aprox.</precio></maquina>
+  <maquina id="paraguas-japon" rareza="2"><nombre>Paraguas de emergencia</nombre><pais>Japón</pais><ciudad>Osaka</ciudad><precio>600 ¥ aprox.</precio></maquina>
+  <maquina id="flores-alemania" rareza="2"><nombre>Flores frescas 24 h</nombre><pais>Alemania</pais><ciudad>Berlín</ciudad><precio>5 € aprox.</precio></maquina>
+  <maquina id="baguette-francia" rareza="2"><nombre>Baguette a cualquier hora</nombre><pais>Francia</pais><ciudad>París</ciudad><precio>1 € aprox.</precio></maquina>
+  <maquina id="cebo-canada" rareza="3"><nombre>Cebo vivo para pesca</nombre><pais>Canadá</pais><ciudad>Ontario</ciudad><precio>5 $ aprox.</precio></maquina>
+  <maquina id="ramen-japon" rareza="2"><nombre>Ramen caliente</nombre><pais>Japón</pais><ciudad>Kioto</ciudad><precio>400 ¥ aprox.</precio></maquina>
+  <maquina id="coches-singapur" rareza="4"><nombre>Torre de coches</nombre><pais>Singapur</pais><ciudad>Singapur</ciudad><precio>Decenas de miles de $</precio></maquina>
+</maquinas>
